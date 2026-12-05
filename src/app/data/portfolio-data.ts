@@ -16,7 +16,7 @@ export const PROFILE = {
   tagline: { fr: "Java • Spring Boot • Angular • Docker • Développement assisté par IA", en: "Java • Spring Boot • Angular • Docker • AI-Assisted Development" },
   email: 'wasselaguech@gmail.com',
   phone: '+216 22 570 553',
-  phoneLink: 'tel:+21622570553',
+  whatsappLink: 'https://wa.me/21622570553',
   location: { fr: "Tunis, Tunisie • Ouvert au télétravail", en: "Tunis, Tunisia • Open to Remote" },
   github: 'https://github.com/wassel-aguech',
   linkedin: 'https://www.linkedin.com/in/wassel-aguech-410918186/',

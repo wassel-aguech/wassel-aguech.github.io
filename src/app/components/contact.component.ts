@@ -113,9 +113,11 @@ import { PROFILE } from '../data/portfolio-data';
             </a>
 
             <br>
-            📞
+            💬 WhatsApp :
             <a
-              [href]="p.phoneLink"
+              [href]="p.whatsappLink"
+              target="_blank"
+              rel="noopener noreferrer"
               style="color:#00e5a0;font-weight:600;white-space:nowrap"
             >
               {{ p.phone }}
