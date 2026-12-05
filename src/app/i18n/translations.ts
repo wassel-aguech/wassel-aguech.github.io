@@ -93,7 +93,7 @@ export const UI: Record<Locale, UiStrings> = {
     },
     skills: {
       eyebrow: "Compétences",
-      title: "Arsenal",
+      title: "Compétences",
       titleAccent: "technique",
       subtitle: "Des outils éprouvés que j'utilise au quotidien."
     },
@@ -105,7 +105,7 @@ export const UI: Record<Locale, UiStrings> = {
     projects: {
       eyebrow: "Projets",
       title: "Projets",
-      titleAccent: "phares",
+      titleAccent: "réalisés",
       subtitle: "3 projets réels tirés de mon CV, à filtrer par catégorie.",
       all: "Tous",
       demo: "Démo"
@@ -229,7 +229,7 @@ export const UI: Record<Locale, UiStrings> = {
     skills: {
       eyebrow: "Skills",
       title: "Tech",
-      titleAccent: "arsenal",
+      titleAccent: "Skills",
       subtitle: "Battle-tested tools I use daily."
     },
     experience: {

@@ -7,7 +7,7 @@ import { Component, inject } from '@angular/core';
   template: `
   <footer><div class="container footer-in">
     <span>© 2026 Wassel Aguech • {{ ui().footer.built }} 🅰️ Angular & ☕ + 🤖</span>
-    <span class="mono"><a href="#home" style="color:#00e5a0;text-decoration:none">{{ ui().footer.backToTop }}</a></span>
+    <!-- <span class="mono"><a href="#home" style="color:#00e5a0;text-decoration:none">{{ ui().footer.backToTop }}</a></span> -->
   </div></footer>
   `
 })
