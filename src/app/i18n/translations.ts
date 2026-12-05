@@ -32,7 +32,7 @@ export interface UiStrings {
     current: string;
   };
   contact: { eyebrow: string; title: string; titleAccent: string; subtitle: string; namePlaceholder: string; emailPlaceholder: string; subjectPlaceholder: string; messagePlaceholder: string; send: string; sending: string; thanks: string; sent: string; error: string; defaultSubject: string; info: string; availability: string; emailMe: string; services: string; servicesList: string; };
-  footer: { built: string; backToTop: string; };
+  footer: { backToTop: string; };
 }
 
 export const UI: Record<Locale, UiStrings> = {
@@ -167,7 +167,6 @@ export const UI: Record<Locale, UiStrings> = {
       servicesList: "Pages vitrines • Applications métier • API REST • Déploiement Docker • Correction de bugs • Intégration IA"
     },
     footer: {
-      built: "Créé avec",
       backToTop: "↑ retour en haut"
     },
   },
@@ -302,7 +301,6 @@ export const UI: Record<Locale, UiStrings> = {
       servicesList: "Landing pages • Business apps • REST APIs • Docker deploy • Bug fixes • AI integration"
     },
     footer: {
-      built: "Built with",
       backToTop: "↑ back to top"
     },
   }
