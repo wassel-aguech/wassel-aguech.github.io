@@ -113,6 +113,15 @@ import { PROFILE } from '../data/portfolio-data';
             </a>
 
             <br>
+            📞
+            <a
+              [href]="p.phoneLink"
+              style="color:#00e5a0;font-weight:600;white-space:nowrap"
+            >
+              {{ p.phone }}
+            </a>
+
+            <br>
             📍 {{ i18n.l(p.location) }}
 
             <br>

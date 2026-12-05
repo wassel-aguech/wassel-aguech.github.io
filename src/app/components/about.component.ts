@@ -17,7 +17,7 @@ import { PROFILE } from '../data/portfolio-data';
         <div *ngIf="!photoOk" class="avatar">WA</div>
         <p style="color:#c6cdea">{{ ui().about.iAm }} <b>{{ p.name }}</b>, {{ i18n.l(p.role) }} {{ ui().about.basedIn }} {{ i18n.l(p.location) }}. {{ ui().about.specialize }} <b style="color:#00e5a0">Java / Spring Boot</b> {{ ui().about.backends }} <b style="color:#6cb8ff">Angular</b>{{ ui().about.frontends }}</p>
         <p style="color:#9aa3c7;margin-top:12px">{{ ui().about.p2 }}</p>
-        <div class="chips"><span class="chip">📍 {{ i18n.l(p.location) }}</span><span class="chip blue">✉️ {{ p.email }}</span></div>
+        <div class="chips"><span class="chip">📍 {{ i18n.l(p.location) }}</span><span class="chip blue">✉️ {{ p.email }}</span><a class="chip purple" [href]="p.phoneLink">📞 {{ p.phone }}</a></div>
         <div class="about-btns">
           <a class="btn btn-primary" [href]="'assets/' + ui().about.cvFile" [attr.download]="ui().about.cvFile">{{ ui().about.downloadCv }}</a>
           <a class="btn btn-ghost" [href]="p.github" target="_blank">GitHub</a>
