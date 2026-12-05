@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, afterNextRender, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { ScrollAnimations } from './animations/scroll-animations';
 import { NavbarComponent } from './components/navbar.component';
 import { FooterComponent } from './components/footer.component';
 import { ScrollTopComponent } from './components/scroll-top.component';
@@ -15,4 +16,9 @@ import { ScrollTopComponent } from './components/scroll-top.component';
     <app-scroll-top />
   `
 })
-export class AppComponent {}
+export class AppComponent {
+  constructor() {
+    const animations = inject(ScrollAnimations);
+    afterNextRender(() => animations.start());
+  }
+}
