@@ -26,6 +26,8 @@ import { TranslationService } from '../i18n/translation.service';
     .ft-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px; }
     .ft-links a { display: inline-block; padding: 6px 2px; color: #00e5a0; font-weight: 600; text-decoration: none; transition: color .2s; }
     .ft-links a:hover { color: #00b8ff; text-decoration: underline; }
+    /* Laisse la place à la flèche « retour en haut » sur les écrans étroits */
+    @media (max-width: 960px) { .ft { padding-bottom: 68px; } }
   `]
 })
 export class FooterComponent {
