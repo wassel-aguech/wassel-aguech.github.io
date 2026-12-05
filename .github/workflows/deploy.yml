@@ -31,10 +31,10 @@ jobs:
         run: npm ci
 
       - name: Build Angular (user site https://wassel-aguech.github.io)
-        run: npm run build -- --base-href=/
+        run: npm run build -- --base-href=/wasselaguech.github.io/
         # Si tu GARDES le nom wasselaguech.github.io sans renommer :
         # remplace la ligne ci-dessus par :
-        # run: npm run build -- --base-href=/wasselaguech.github.io/
+        # run: npm run build -- --base-href=/wasselaguech.github.io/wasselaguech.github.io/
 
       - name: SPA fallback for Angular Router
         run: cp dist/wassel-aguech-portfolio/browser/index.html dist/wassel-aguech-portfolio/browser/404.html
