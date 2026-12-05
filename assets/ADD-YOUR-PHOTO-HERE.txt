@@ -1,0 +1,17 @@
+TO ADD YOUR REAL PHOTO:
+
+1. Take your file: D:\freelance\wassel.jpg
+2. Copy it to this folder as: profile.jpg
+   Full path in project: portfolio/src/assets/profile.jpg
+
+Example on Windows:
+  copy "D:\freelance\wassel.jpg" "portfolio\src\assets\profile.jpg"
+
+3. Re-run: npm start
+
+The site already points to assets/profile.jpg in:
+- Hero (top round photo)
+- About (large photo)
+
+If no file exists, it gracefully shows the "WA" avatar instead.
+Recommended: square photo 500x500px or larger, JPG.
