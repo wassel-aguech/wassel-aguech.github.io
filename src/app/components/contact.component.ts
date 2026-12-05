@@ -152,13 +152,13 @@ import { PROFILE } from '../data/portfolio-data';
               💼 LinkedIn
             </a>
 
-            <a
+            <!-- <a
               class="chip purple"
               [href]="'mailto:'+p.email"
               style="text-decoration:none"
             >
               ✉️ {{ ui().contact.emailMe }}
-            </a>
+            </a> -->
 
           </div>
 

@@ -41,7 +41,7 @@ import { PROFILE } from '../data/portfolio-data';
         <pre><span class="c-c">{{ ui().hero.codeComment }}</span>
 <span class="c-k">const</span> <span class="c-f">developer</span> = &#123;
   name: <span class="c-s">'Wassel Aguech'</span>,
-  stack: [<span class="c-s">'Java'</span>, <span class="c-s">'Spring Boot'</span>, <span class="c-s">'Angular'</span>,],
+  stack: [<span class="c-s">'Java'</span>, <span class="c-s">'Spring Boot'</span>, <span class="c-s">'Angular'</span>],
   dockerized: <span class="c-k">true</span>,
   aiPowered: <span class="c-k">true</span>,
   hireable: <span class="c-f">function</span>() &#123;
