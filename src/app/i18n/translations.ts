@@ -38,9 +38,9 @@ export interface UiStrings {
 export const UI: Record<Locale, UiStrings> = {
   fr: {
     meta: {
-      title: 'Wassel Aguech | Développeur Web Full Stack',
+      title: "Wassel Aguech – Développeur Web Full Stack (Java, Angular) | Tunis",
       description:
-        'Portfolio de Wassel Aguech, développeur web full stack spécialisé en Java, Spring Boot et Angular. Basé à Tunis, Tunisie.'
+        "Wassel Aguech, développeur web full stack à Tunis : sites web et applications sur mesure en Java, Spring Boot et Angular. Portfolio, projets et contact."
     },
     nav: {
       about: "À propos",
@@ -172,9 +172,9 @@ export const UI: Record<Locale, UiStrings> = {
   },
   en: {
     meta: {
-      title: 'Wassel Aguech | Full Stack Web Developer',
+      title: "Wassel Aguech – Full-Stack Web Developer (Java, Angular) | Tunis",
       description:
-        'Portfolio of Wassel Aguech, full stack web developer specialized in Java, Spring Boot and Angular. Based in Tunis, Tunisia.'
+        "Wassel Aguech, full-stack web developer in Tunis: custom websites and web apps built with Java, Spring Boot and Angular. Portfolio, projects and contact."
     },
     nav: {
       about: "About",

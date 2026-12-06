@@ -13,7 +13,7 @@ import { PROFILE } from '../data/portfolio-data';
     <h2>{{ ui().about.title }} <span>{{ ui().about.titleAccent }}</span></h2></div>
     <div class="grid2">
       <div class="card">
-        <img *ngIf="photoOk" [src]="p.photo" alt="Wassel Aguech photo" class="profile-photo large" (error)="photoOk=false" />
+        <img *ngIf="photoOk" [src]="p.photo" alt="Photo de Wassel Aguech, développeur web full stack" class="profile-photo large" (error)="photoOk=false" />
         <div *ngIf="!photoOk" class="avatar">WA</div>
         <p style="color:#c6cdea">{{ ui().about.iAm }} <b>{{ p.name }}</b>, {{ i18n.l(p.role) }} {{ ui().about.basedIn }} {{ i18n.l(p.location) }}. {{ ui().about.specialize }} <b style="color:#00e5a0">Java / Spring Boot</b> {{ ui().about.backends }} <b style="color:#6cb8ff">Angular</b>{{ ui().about.frontends }}</p>
         <p style="color:#9aa3c7;margin-top:12px">{{ ui().about.p2 }}</p>

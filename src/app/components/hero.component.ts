@@ -10,7 +10,7 @@ import { PROFILE } from '../data/portfolio-data';
     <div class="hero-card">
       <div>
         <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-          <img [src]="p.photo" alt="Wassel Aguech" class="profile-photo" onerror="this.style.display='none'" />
+          <img [src]="p.photo" alt="Wassel Aguech, développeur web full stack à Tunis" class="profile-photo" onerror="this.style.display='none'" />
           <div class="badge"><span class="dot"></span> {{ ui().hero.available }}</div>
         </div>
         <p class="mono" style="color:#00e5a0;margin:18px 0 8px">👋 {{ ui().hero.greeting }}</p>
