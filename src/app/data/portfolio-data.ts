@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
     gradient: 'linear-gradient(135deg,#ff9f43,#ff5e7a)',
     image: 'assets/superwassel.png',
     github: 'https://github.com/wassel-aguech',
-    demo: '#',
+    demo: 'https://superwassel.live/',
     category: 'Frontend'
   }
 ];

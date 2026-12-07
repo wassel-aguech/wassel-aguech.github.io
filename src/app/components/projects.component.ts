@@ -25,7 +25,7 @@ import { PROJECTS } from '../data/portfolio-data';
         <div class="chips"><span class="chip blue" *ngFor="let t of pr.tech">{{ t }}</span></div>
         <div style="display:flex;gap:10px;margin-top:16px">
           <a class="btn btn-ghost" style="padding:9px 16px" [href]="pr.github" target="_blank">💻 Code</a>
-          <a class="btn btn-primary" style="padding:9px 16px" [href]="pr.demo">🔗 {{ ui().projects.demo }}</a>
+          <a class="btn btn-primary" style="padding:9px 16px" [href]="pr.demo" target="blanc">🔗 {{ ui().projects.demo }}</a>
         </div>
       </div>
     </div>
