@@ -86,7 +86,7 @@ export const EXPERIENCE = [
     tags: ['Angular', 'TypeScript', 'Responsive']
   },
   {
-    role: { fr: "Développeur Full Stack (Stage Master) — KFY, Tunis", en: "Full Stack Developer (Master internship) — KFY, Tunis" },
+    role: { fr: "Développeur Full Stack (Stage Master) — KFY, Russie", en: "Full Stack Developer (Master internship) — KFY, Tunis" },
     period: { fr: "Janv. 2019 — Juil. 2019", en: "Jan. 2019 — Jul. 2019" },
     desc: { fr: "Application web de gestion d'école primaire : Front Angular, Back Java Spring Boot. Modules enseignants, élèves, classes, devoirs, salles, emplois du temps. Base SQL et API REST intégrées et testées.", en: "Primary school management web app: Angular front end, Java Spring Boot back end. Teachers, students, classes, homework, rooms and timetable modules. SQL database and REST APIs integrated and tested." },
     tags: ['Angular', 'Spring Boot', 'SQL']
